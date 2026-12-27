@@ -1,5 +1,7 @@
 # Cofacts 真的假的
 
+**中文** ・ [English](https://github.com/cofacts/.github/blob/main/profile/README.en.md)
+
 把可疑訊息傳給 LINE 機器人，就能看到志工寫的查核回應。程式、資料、會議記錄全部公開，歡迎一起做。
 *Forward a suspicious message to our LINE bot and get fact-checks written by volunteers. Code, data and meeting notes are all open.*
 
@@ -62,7 +64,7 @@
 
 想知道大家最近在忙什麼，可以看[每週會議記錄](https://github.com/cofacts/kb/tree/main/src/meetings)。發現資安漏洞請不要開公開 issue，照[資安政策](https://github.com/cofacts/.github/blob/main/SECURITY.md)私下回報。
 
-*Start with rumors-site: it only needs Node.js 24 and already points to a test API. Copy `.env.sample` to `.env`, then run `npm install` and `npm run dev`. Pick a `good first issue`, ask in the issue whether it is still wanted, then open a pull request. Report security problems [privately](https://github.com/cofacts/.github/blob/main/SECURITY.md).*
+*These steps in English: [Your first pull request](https://github.com/cofacts/.github/blob/main/profile/README.en.md#your-first-pull-request).*
 
 ---
 
